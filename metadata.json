@@ -1,0 +1,6 @@
+{
+  "name": "unCute Lyrics Grabber",
+  "description": "Grab lyrics from active media notifications formatted like genius.com with structural tags, direct links, and copy features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
